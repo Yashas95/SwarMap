@@ -8,3 +8,4 @@
 @media(max-width:470px){.intro{flex-wrap:wrap}.location{border:0;background:none;padding:0}.intro .location{max-width:100%}.mapfoot{font-size:11px}.panel{border-radius:12px}.maparea{height:245px}.district{width:100%}.intro .eyebrow{font-size:10px}.modes button{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 .reviewsteps{padding:12px 12px 12px 32px;list-style:decimal;color:#d6cde6;font-size:14px;border:1px solid #393542;border-radius:8px;margin-bottom:10px}
+.orbring>svg{pointer-events:none}.orb{position:relative;z-index:1}
